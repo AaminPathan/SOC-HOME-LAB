@@ -1,0 +1,34 @@
+# Local operating-system files
+.DS_Store
+Thumbs.db
+
+# Splunk runtime and generated data
+var/
+tmp/
+*.idx
+*.db
+*.pid
+*.lock
+
+# Logs and exported raw events
+*.log
+*.evtx
+exports/
+
+# Secrets and private configuration
+*.pem
+*.key
+*.pfx
+*.p12
+.env
+.env.*
+secrets/
+credentials/
+
+# VM and editor files
+*.vmx
+*.vmdk
+*.ova
+*.ovf
+.vscode/
+.idea/
